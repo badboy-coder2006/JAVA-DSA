@@ -19,6 +19,7 @@
 | [0589-n-ary-tree-preorder-traversal](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0687-longest-univalue-path](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0687-longest-univalue-path/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
@@ -37,6 +38,7 @@
 | [0589-n-ary-tree-preorder-traversal](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0687-longest-univalue-path](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0687-longest-univalue-path/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
@@ -67,6 +69,7 @@
 | [0501-find-mode-in-binary-search-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0501-find-mode-in-binary-search-tree/) | Easy |
 | [0508-most-frequent-subtree-sum](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0508-most-frequent-subtree-sum/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0687-longest-univalue-path](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0687-longest-univalue-path/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
@@ -352,4 +355,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0508-most-frequent-subtree-sum](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0508-most-frequent-subtree-sum/) | Medium |
+| [0687-longest-univalue-path](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0687-longest-univalue-path/) | Medium |
 <!---LeetCode Topics End-->
