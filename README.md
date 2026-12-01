@@ -21,6 +21,7 @@
 | [0606-construct-string-from-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0687-longest-univalue-path](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0687-longest-univalue-path/) | Medium |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
@@ -41,6 +42,7 @@
 | [0606-construct-string-from-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0687-longest-univalue-path](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0687-longest-univalue-path/) | Medium |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
@@ -54,6 +56,7 @@
 | [0429-n-ary-tree-level-order-traversal](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
@@ -73,6 +76,7 @@
 | [0606-construct-string-from-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0687-longest-univalue-path](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0687-longest-univalue-path/) | Medium |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
@@ -90,6 +94,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1346-check-if-n-and-its-double-exist](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
