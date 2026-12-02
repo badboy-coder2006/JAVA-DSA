@@ -28,6 +28,7 @@
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
+| [1325-delete-leaves-with-a-given-value](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1325-delete-leaves-with-a-given-value/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -50,6 +51,7 @@
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
+| [1325-delete-leaves-with-a-given-value](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1325-delete-leaves-with-a-given-value/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -86,6 +88,7 @@
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
+| [1325-delete-leaves-with-a-given-value](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1325-delete-leaves-with-a-given-value/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
