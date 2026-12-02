@@ -27,6 +27,7 @@
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -48,6 +49,7 @@
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,6 +62,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0965-univalued-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0965-univalued-binary-tree/) | Easy |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +85,7 @@
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1161-maximum-level-sum-of-a-binary-tree/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
+| [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1315-sum-of-nodes-with-even-valued-grandparent/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
