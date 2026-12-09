@@ -146,6 +146,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1539-kth-missing-positive-number](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
+| [2109-adding-spaces-to-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2903-find-indices-with-index-and-value-difference-i/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
@@ -169,6 +170,7 @@
 | [1346-check-if-n-and-its-double-exist](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1346-check-if-n-and-its-double-exist/) | Easy |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
+| [2109-adding-spaces-to-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2903-find-indices-with-index-and-value-difference-i/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
@@ -247,6 +249,7 @@
 | [0988-smallest-string-starting-from-leaf](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0988-smallest-string-starting-from-leaf/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2109-adding-spaces-to-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 | [4030-check-ascii-palindromic](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/4030-check-ascii-palindromic/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -271,6 +274,7 @@
 | [0566-reshape-the-matrix](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0682-baseball-game](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
+| [2109-adding-spaces-to-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2109-adding-spaces-to-a-string/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
