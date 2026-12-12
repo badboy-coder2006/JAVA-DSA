@@ -291,6 +291,7 @@
 | [0002-add-two-numbers](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0143-reorder-list](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0143-reorder-list/) | Medium |
+| [0382-linked-list-random-node](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0382-linked-list-random-node/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -319,6 +320,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0002-add-two-numbers/) | Medium |
 | [0043-multiply-strings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0043-multiply-strings/) | Medium |
+| [0382-linked-list-random-node](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0382-linked-list-random-node/) | Medium |
 | [0415-add-strings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0415-add-strings/) | Easy |
 | [0633-sum-of-square-numbers](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -387,4 +389,12 @@
 | ------- | ------- |
 | [0508-most-frequent-subtree-sum](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0508-most-frequent-subtree-sum/) | Medium |
 | [0687-longest-univalue-path](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0687-longest-univalue-path/) | Medium |
+## Reservoir Sampling
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0382-linked-list-random-node](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0382-linked-list-random-node/) | Medium |
+## Randomized
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0382-linked-list-random-node](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0382-linked-list-random-node/) | Medium |
 <!---LeetCode Topics End-->
