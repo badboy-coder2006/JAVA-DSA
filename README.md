@@ -147,6 +147,7 @@
 | [1539-kth-missing-positive-number](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 | [2109-adding-spaces-to-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2109-adding-spaces-to-a-string/) | Medium |
+| [2326-spiral-matrix-iv](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2326-spiral-matrix-iv/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2903-find-indices-with-index-and-value-difference-i/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
@@ -279,6 +280,7 @@
 | [0682-baseball-game](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [2109-adding-spaces-to-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2109-adding-spaces-to-a-string/) | Medium |
+| [2326-spiral-matrix-iv](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -295,6 +297,7 @@
 | [0143-reorder-list](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0143-reorder-list/) | Medium |
 | [0382-linked-list-random-node](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0382-linked-list-random-node/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [2326-spiral-matrix-iv](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -336,6 +339,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0566-reshape-the-matrix](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0566-reshape-the-matrix/) | Easy |
+| [2326-spiral-matrix-iv](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2326-spiral-matrix-iv/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
