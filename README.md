@@ -172,6 +172,7 @@
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 | [2109-adding-spaces-to-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2109-adding-spaces-to-a-string/) | Medium |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2903-find-indices-with-index-and-value-difference-i/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
@@ -268,6 +269,7 @@
 | [0844-backspace-string-compare](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1574-shortest-subarray-to-be-removed-to-make-array-sorted/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -292,6 +294,7 @@
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0143-reorder-list](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0143-reorder-list/) | Medium |
 | [0382-linked-list-random-node](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0382-linked-list-random-node/) | Medium |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
