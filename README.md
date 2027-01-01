@@ -125,6 +125,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0139-word-break](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0139-word-break/) | Medium |
 | [0414-third-maximum-number](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0414-third-maximum-number/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0455-assign-cookies](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0455-assign-cookies/) | Easy |
@@ -213,6 +214,7 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0139-word-break](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0139-word-break/) | Medium |
 | [0205-isomorphic-strings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0290-word-pattern](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0290-word-pattern/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -248,6 +250,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0043-multiply-strings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0043-multiply-strings/) | Medium |
+| [0139-word-break](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0139-word-break/) | Medium |
 | [0205-isomorphic-strings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0257-binary-tree-paths](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0257-binary-tree-paths/) | Easy |
 | [0290-word-pattern](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0290-word-pattern/) | Easy |
@@ -270,6 +273,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0139-word-break](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0139-word-break/) | Medium |
 | [0392-is-subsequence](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0647-palindromic-substrings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0647-palindromic-substrings/) | Medium |
 ## Stack
@@ -424,4 +428,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0658-find-k-closest-elements](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0658-find-k-closest-elements/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0139-word-break/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0139-word-break/) | Medium |
+## Brute-Force Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0139-word-break/) | Medium |
 <!---LeetCode Topics End-->
