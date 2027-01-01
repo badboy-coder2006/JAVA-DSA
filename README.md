@@ -162,6 +162,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0647-palindromic-substrings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0647-palindromic-substrings/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0777-swap-adjacent-in-lr-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0777-swap-adjacent-in-lr-string/) | Medium |
 | [0844-backspace-string-compare](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
@@ -248,6 +249,7 @@
 | [0415-add-strings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0415-add-strings/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0606-construct-string-from-binary-tree](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0606-construct-string-from-binary-tree/) | Medium |
+| [0647-palindromic-substrings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0647-palindromic-substrings/) | Medium |
 | [0709-to-lower-case](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0709-to-lower-case/) | Easy |
 | [0777-swap-adjacent-in-lr-string](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0777-swap-adjacent-in-lr-string/) | Medium |
 | [0844-backspace-string-compare](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0844-backspace-string-compare/) | Easy |
@@ -262,6 +264,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0392-is-subsequence](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0392-is-subsequence/) | Easy |
+| [0647-palindromic-substrings](https://github.com/badboy-coder2006/JAVA-DSA/tree/main/0647-palindromic-substrings/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
